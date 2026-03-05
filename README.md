@@ -434,17 +434,6 @@ The RAG system contains curated medical knowledge in both Arabic and English cov
 
 ---
 
-## 📸 Screenshots
-
-> _Add screenshots of your application here_
-
-| Dashboard | AI Chat | Exercises |
-|:---------:|:-------:|:---------:|
-| ![Dashboard](screenshots/dashboard.png) | ![Chat](screenshots/chat.png) | ![Exercises](screenshots/exercises.png) |
-
-| Monitoring | Predictions | VR Digital Twin |
-|:----------:|:-----------:|:---------------:|
-| ![Monitoring](screenshots/monitoring.png) | ![Predictions](screenshots/predictions.png) | ![VR](screenshots/vr.png) |
 
 ---
 
